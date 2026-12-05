@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+*.zip
+moa-backup-*.json
+test-results/
